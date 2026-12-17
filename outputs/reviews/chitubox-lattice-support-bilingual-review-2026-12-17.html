@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>晶格支撑教程 · 中英口播对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f9;color:#172d40;font:16px/1.7 "Microsoft YaHei",sans-serif}main{max-width:1220px;margin:auto;padding:36px 4%}h1{font-size:clamp(23px,4vw,36px);margin:6px 0}small,summary{color:#006d68;font-weight:bold;letter-spacing:.06em}p{margin:6px 0 16px;color:#496072}nav{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:18px}button{font:inherit;font-size:14px;cursor:pointer;border:1px solid #b6ccd1;color:#18485b;background:white;padding:6px 14px;border-radius:6px}button:hover,button[aria-pressed=true]{background:#006d68;color:white}table{width:100%;table-layout:fixed;border-spacing:0;background:white}th,td{text-align:left;vertical-align:top;padding:17px;border-bottom:1px solid #dde5ec}thead th{position:sticky;top:0;background:#16354b;color:white;padding-block:10px}thead th:first-child{width:72px}thead th:nth-child(2){width:41%}tbody th{color:#08736f;font-variant-numeric:tabular-nums}tr:hover td{background:#f6fbfa}.zh{white-space:pre-line}.en{font:18px/1.55 Calibri,Arial,sans-serif;white-space:pre-line}details{font-size:14px;line-height:1.6;color:#455766;background:#eff6f6;margin-top:12px;padding:6px 12px;border-left:3px solid #82bcb2}summary{cursor:pointer;font-size:13px}#r13 details{background:#fff6e4;border-color:#d69935}#r13 summary{color:#85500d}.only .zh,.only details{display:none}footer{margin-top:18px;font-size:13px;color:#526479}
+@media(max-width:740px){main{padding:20px 4%}thead{display:none}table,tbody,tr,td,th{display:block}tr{border-bottom:2px solid #a9c6cf}td,th{border:0;padding:7px 14px}td:last-child{padding-bottom:16px}.en{font-size:17px}}
+@media print{main{padding:0}body{background:white;font-size:10pt}nav{display:none}tr{break-inside:avoid}thead th{position:static;color:black;background:white}td,th{padding:7px}.en{font-size:11pt}details,summary{font-size:9pt}details:not([open]){display:none}}
+</style>
+<main><small>CHITUBOX　/　LATTICE SUPPORT　·　17 镜</small>
+<h1>晶格支撑教程 · 中英口播对照</h1>
+<p>中文按原表保留，英文按镜头节奏翻译。备注不读。新按钮名称为暂译，录音前请核对英文界面和第 13 镜的“每一个”。</p>
+<nav><button id="mode" aria-pressed="false">只看英文</button><button id="notes">展开全部备注</button><button onclick="window.print()">打印当前视图</button></nav>
+<table><thead><tr><th>镜号</th><th class="zh">中文原文</th><th>英文口播</th></tr></thead><tbody>
+<tr id="r1"><th scope="row">01</th><td class="zh">支撑，是影响模型打印成败最重要的因素。</td><td><div class="en" lang="en">Supports are the single most important factor in whether a print succeeds or fails.</div><details><summary>审校备注</summary>中文“最重要”对应 the single most important，语气很强。若只想强调重要性，英文可用 Supports can make or break a print.</details></td></tr>
+<tr id="r2"><th scope="row">02</th><td class="zh">这是普通的自动支撑，支撑会进入腔体。而这，是晶格支撑，支撑只停留在模型外表。（录屏）</td><td><div class="en" lang="en">Here’s what you get with standard auto supports. See how they extend into the cavity? Now look at Lattice Support. The supports stay on the outside.</div><details><summary>审校备注</summary>“（录屏）”是画面备注，不读。</details></td></tr>
+<tr id="r3"><th scope="row">03</th><td class="zh">这是普通的自动支撑，细密杂乱。</td><td><div class="en" lang="en">Take a closer look at the standard auto supports. They’re thin, tightly packed, and all over the place.</div></td></tr>
+<tr id="r4"><th scope="row">04</th><td class="zh">而这，是独立算法生成的晶格支撑，支撑点会尽可能落在网状结构交汇处，更方便模型后处理。</td><td><div class="en" lang="en">Now compare that with Lattice Support. It uses a dedicated algorithm to place contact points where the lattice struts meet whenever possible. That makes post-processing easier.</div><details><summary>审校备注</summary>保留“尽可能”的限定。struts 指构成晶格的杆件，contact points 指支撑与模型接触的位置。</details></td></tr>
+<tr id="r5"><th scope="row">05</th><td class="zh">普通的自动支撑生成后，需要手动删除内部的每个支撑。</td><td><div class="en" lang="en">With standard auto supports, you have to go in and manually delete each support inside the model.</div></td></tr>
+<tr id="r6"><th scope="row">06</th><td class="zh">如果漏删的话，后处理会很难、甚至无法拆除。</td><td><div class="en" lang="en">Miss one, and it can be difficult or even impossible to remove after printing.</div><details><summary>审校备注</summary>中文可微调为“如果漏删，打印后这些支撑就很难拆除，甚至根本拆不掉。”原句“无法拆除”缺少明确对象。</details></td></tr>
+<tr id="r7"><th scope="row">07</th><td class="zh">而使用晶格支撑，模型内部不会生成任何支撑，可以节省前处理用时。</td><td><div class="en" lang="en">Lattice Support doesn’t generate any supports inside the model, so you spend less time on print prep.</div></td></tr>
+<tr id="r8"><th scope="row">08</th><td class="zh">打印完成后放心拆支撑即可。</td><td><div class="en" lang="en">Once the print’s done, just take the supports off.</div></td></tr>
+<tr id="r9"><th scope="row">09</th><td class="zh">Chitubox的新功能——晶格支撑，采用独立算法，针对弹性晶格模型开发。</td><td><div class="en" lang="en">Lattice Support is a new feature in CHITUBOX. It uses a dedicated algorithm developed for flexible lattice structures.</div><details><summary>审校备注</summary>保留专用算法和适用模型两层信息。若要突出材料受力后回弹，flexible 可换成 elastic。</details></td></tr>
+<tr id="r10"><th scope="row">10</th><td class="zh">初次使用时，需要在设置-布局中，勾选编辑支撑、晶格定向与晶格支撑，将其加入到功能栏。</td><td><div class="en" lang="en">The first time you use it, go to Settings, then Layout. Check the boxes for Edit Supports, Lattice Orientation, and Lattice Support to add them to your toolbar.</div><details><summary>审校备注</summary>新功能名称按中文暂译。请与英文录屏核对，尤其是 Edit Supports 和 Lattice Orientation。</details></td></tr>
+<tr id="r11"><th scope="row">11</th><td class="zh">然后导入模型，点击“晶格定向”，这是摆放效果。
+对比普通定向，晶格定向会使晶格模型重心贴近平台、竖向摆放，减轻打印时的晃动，同时降低所需支撑数量。</td><td><div class="en" lang="en">Next, import your model and click Lattice Orientation. Here’s how it sits on the build plate.
+
+Compared with standard orientation, Lattice Orientation positions the model upright and brings its center of gravity closer to the build plate. That helps reduce wobble during printing and cuts down on the number of supports you need.</div><details><summary>审校备注</summary>保留了原文的重心、朝向、晃动和支撑数量四项信息。对比画面宜明确标出常规定向和晶格定向。</details></td></tr>
+<tr id="r12"><th scope="row">12</th><td class="zh">点击“晶格支撑”，可以选择打开此处的“自动支撑”按钮，点击“应用”。</td><td><div class="en" lang="en">Click Lattice Support. Here, you can turn on Auto Support and click Apply.</div></td></tr>
+<tr id="r13"><th scope="row">13</th><td class="zh">这是生成结果。可以看到，支撑点排布在网状模型的每一个交汇处，且不会进入镂空模型的内部。</td><td><div class="en" lang="en">Here’s the result. On this model, you can see a contact point at every lattice junction, and none of the supports extend inside.</div><details open><summary>录音前核对</summary>录音前核对。“每一个”仅指本例，强于第 4 镜的“尽可能”。如果画面不能确认每个交汇处都有接触点，建议将中文“每一个交汇处”改为“交汇处”，英文第二句用 The contact points sit at the lattice junctions, and none of the supports extend inside.</details></td></tr>
+<tr id="r14"><th scope="row">14</th><td class="zh">此时chitubox的右下角，会提示需要调整的选项。</td><td><div class="en" lang="en">A message in the bottom-right corner of CHITUBOX tells you what needs adjusting.</div></td></tr>
+<tr id="r15"><th scope="row">15</th><td class="zh">我们点击“调整支撑”，则会来到“编辑支撑”的功能界面。
+
+把标红的支撑手动调整，使其变为绿色即可。</td><td><div class="en" lang="en">Click Adjust Supports to open the Edit Supports panel.
+
+Manually adjust the supports highlighted in red until they turn green.</div><details><summary>审校备注</summary>分别保留“调整支撑”和“编辑支撑”。若后者是独立页面，panel 可改为 workspace。</details></td></tr>
+<tr id="r16"><th scope="row">16</th><td class="zh">再检查一下模型整体，对支撑比较稀疏的悬空区域，可以使用手动支撑进行二次加固。</td><td><div class="en" lang="en">Give the whole model another look. If the supports under an overhang are too far apart, use Manual Support to add a few more.</div></td></tr>
+<tr id="r17"><th scope="row">17</th><td class="zh">打印完成后，可以看到：模型没有断层，效果完好。快来试试吧。</td><td><div class="en" lang="en">Here’s the finished print. There’s no visible layer separation, and the model looks great. Give Lattice Support a try!</div></td></tr>
+</tbody></table><footer>教程长视频-晶格支撑教程-工作表1.csv　·　2026 年 12 月 17 日</footer></main>
+<script>
+const mode=document.querySelector('#mode'),notes=document.querySelector('#notes'),items=[...document.querySelectorAll('details')];
+mode.onclick=()=>{const b=document.body.classList.toggle('only');mode.textContent=b?'返回中英对照':'只看英文';mode.setAttribute('aria-pressed',String(b));notes.hidden=b};
+function sync(){notes.textContent=items.every(x=>x.open)?'收起全部备注':'展开全部备注'}
+notes.onclick=()=>{const b=!items.every(x=>x.open);items.forEach(x=>x.open=b);sync()};items.forEach(x=>x.ontoggle=sync);
+</script></html>
