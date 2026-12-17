@@ -6,6 +6,8 @@ Black Friday Prices This Christmas
 
 ## Message
 
+📅 Dec 22, 2026 – Jan 5, 2027
+
 Printing gifts or stocking up for your next project? Shop Christmas picks on ChituNest at Black Friday prices, including RESIONE resin, JAMG HE filament bundles, and Chitu Systems printing accessories.
 
 ## Button

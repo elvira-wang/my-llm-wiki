@@ -6,6 +6,8 @@
 
 **Black Friday Deals, Extended**
 
+📅 December 22, 2026 – January 5, 2027
+
 Printing ornaments, gifts, or a batch of miniatures over the holidays? Our Black Friday deals are continuing on ChituNest this Christmas.
 
 - **RESIONE WW-ABS Water-Washable Resin** for detailed prints, $30.99 for 1 kg
@@ -33,4 +35,4 @@ Open ChituNest from the CHITUBOX home page to shop the Christmas deals.
 | Hoopat $62.99，支持免螺丝更换兼容离型膜 | 用户最新报价及 [Hoopat 官方产品页](https://www.chitusystems.com/products/hoopat-resin-tank) |
 | H2 Mini Heater $49.40，用于低温环境下的打印机腔体加热 | 用户最新报价及 [H2 Mini Heater 官方产品页](https://www.chitusystems.com/products/chitu-h2-3d-printer-heater) |
 
-本轮未提供圣诞活动截止日期。Dental 抽赠此前只确认至 12 月 6 日，圣诞文案省略抽赠信息。
+Dental 抽赠此前只确认至 12 月 6 日，圣诞文案省略抽赠信息。

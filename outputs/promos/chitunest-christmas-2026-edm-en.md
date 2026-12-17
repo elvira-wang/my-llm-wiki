@@ -14,6 +14,8 @@ Shop water-washable resin, 6 kg resin bundles, and the Hoopat quick-release vat.
 
 **Black Friday Deals, Extended**
 
+📅 December 22, 2026 – January 5, 2027
+
 Printing gifts or lining up your next batch of miniatures? We're keeping the Black Friday deals going on ChituNest this Christmas. Stock up on resin and pick up a quick-release vat to make film changes easier.
 
 ### RESIONE WW-ABS Water-Washable Resin
@@ -57,7 +59,7 @@ The CHITUBOX Team
 ## 编辑与投放说明
 
 - 受众为 ChituNest 及 CHITUBOX 用户。邮件以圣诞期间延续黑五优惠开场，接三款主推商品，最后补充 H2 的冬季使用场景。每款商品可搭配一张图和一个商品按钮。
-- 按钮为文案占位，投放前绑定 ChituNest 对应商品页。地区报价以商城为准。圣诞活动截止日待确认。
+- 按钮为文案占位，投放前绑定 ChituNest 对应商品页。地区报价以商城为准。
 - 价格采用用户更新的社媒稿及本轮报价。圣诞价格与早期黑五素材中的个别数字有变动，活动主题使用 “Black Friday Deals, Extended”。
 - Dental 抽赠此前确认截至 12 月 6 日，本邮件聚焦圣诞商品。
 
