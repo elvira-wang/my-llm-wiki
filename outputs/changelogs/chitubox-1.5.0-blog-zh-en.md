@@ -63,7 +63,7 @@ That used to mean splitting the model first. Now you can turn on Hollowing Block
 
 在未封闭的口扫模型上画一条闭合路径，「修边填实」会沿路径修去多余边缘，生成实体底座。画完先预览一下效果，如果不合适，可以调整原来的路径，或重新绘制。
 
-Draw a closed loop around the part of the dental scan you want to keep. Trim and Fill removes the excess and closes off the bottom with a solid base. If the preview looks a little off, you can tweak the line or draw a new one.
+Draw a closed path around the part of the dental scan you want to keep. Trim & Solidify removes the excess and closes off the bottom with a solid base. If the preview looks a little off, you can tweak the path or draw a new one.
 
 <!-- 视频：齿科修边填实与局部调整 -->
 
@@ -95,7 +95,7 @@ With vertical projection, every part of the image projects in the same direction
 
 **支撑底阀角度可调**　新增「底阀边缘角度」参数，给铲刀留出一点空间，方便从平台上取下模型。
 
-**Adjustable raft edges** The new raft edge angle setting gives you a little room to slide a scraper under the raft and lift your print off the build plate.
+**Adjustable raft edges** The new Raft Slope parameter gives you a little room to slide a scraper under the raft and lift your print off the build plate.
 
 **模型导入可选三种布局**　模型可以保留原始世界坐标、在当前平台居中，或交给 CHITUBOX 自动排版。
 
@@ -103,7 +103,7 @@ With vertical projection, every part of the image projects in the same direction
 
 **右键即可导出模型**　在平台上选中一个或多个模型，点击右键，选择「导出所选模型」即可。
 
-**Right-click to export** Select one or more models on the build plate, then right-click and choose Export Selected Models.
+**Right-click to export** Select one or more models on the build plate, then right-click and choose Export Selected Model.
 
 **错误检测壳体更易定位**　在「错误检测」中，可以逐个切换壳体，也可以一次选中多个。视图会自动放大选中的壳体，并用绿色描出轮廓。
 
